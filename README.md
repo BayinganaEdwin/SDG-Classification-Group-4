@@ -13,22 +13,9 @@ This system classifies documents into 27 unique SDG 3 target indicators, handlin
 │   ├── Devex_train.csv             # Training data (contains text and Label 1 to 12)
 │   ├── Devex_test_questions.csv    # Test data (contains text; target labels omitted)
 │   └── Devex_test_predictions.csv  # Final generated predictions on the test set
-├── notebooks/
-│   └── SDG_Classification_Colab.ipynb # End-to-end Jupyter notebook optimized for Google Colab
-├── src/
-│   ├── preprocessing.py            # Clean text (HTML tag removal, lowercase, lemmatization/stemming)
-│   ├── features.py                 # Feature extractor (TF-IDF & pre-trained S-BERT embeddings)
-│   ├── models.py                   # Multi-label wrappers (Binary Relevance, Classifier Chains, custom Label Powerset)
-│   ├── train.py                    # Experiment tracking, model evaluation & serialization
-│   └── predict.py                  # Predicts target indicators on test set matching expected format
+├── SDG_Classification_Colab.ipynb # End-to-end Jupyter notebook optimized for Google Colab
 ├── results/
-│   ├── experiment_results.csv      # Logged metrics for all 10 experiments
-│   ├── model_comparison.png        # Comparison chart of Hamming Loss
-│   └── label_distribution.png      # Class distribution chart of SDG 3 indicators
-├── models/                         # Serialized best-performing pipeline components (pickle format)
-├── requirements.txt                # List of system dependency requirements
-├── generate_report.py              # Compiles final PDF academic report
-└── Group_Alpha_Assignment2.pdf     # The final compiled professional PDF academic report
+└── requirements.txt                # List of system dependency requirements
 ```
 
 ---
@@ -37,8 +24,8 @@ This system classifies documents into 27 unique SDG 3 target indicators, handlin
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/group-alpha/sdg-text-classification.git
-   cd sdg-text-classification
+   git clone https://github.com/BayinganaEdwin/SDG-Classification-Group-4.git
+   cd SDG-Classification-Group-4
    ```
 
 2. **Create a virtual environment** (recommended):
