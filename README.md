@@ -85,7 +85,12 @@ The classification system was evaluated on a standard 80/20 train/validation spl
 | **E9** | Tuned LinearSVC | TF-IDF (1-1 words, 5k) + BR + LinearSVC (C=2.0) | 0.04674 | 0.61741 | 0.55483 | 0.75589 | 0.52181 |
 | **E10** | MLP Network | TF-IDF (1-1 words, 5k) + BR + MLP | 0.05318 | 0.48931 | 0.29280 | 0.80000 | 0.35244 |
 
-### Key Discussion Points:
+### Key Points:
 1. **Model Performance**: `LinearSVC` (E4) achieved the lowest Hamming Loss (0.04662) due to SVMs' strong generalization on high-dimensional sparse representations (like TF-IDF matrices).
 2. **Label Correlation**: While `Classifier Chains` (E6) modeled label correlations, error propagation across sequential labels limited its overall Hamming Loss improvement compared to independent `Binary Relevance`.
 3. **Label Powerset**: Treating label combinations as distinct classes (E7) led to high sparsity (classes with a single instance), reducing overall performance.
+
+### Group 4 members:
+- Josephine Duba Kanu
+- Josue Byiringiro
+- Edwin Bayingana
